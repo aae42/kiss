@@ -79,6 +79,7 @@ linkedin = "ribice"
 facebook = "ribice"
 instagram = ""
 codepen = ""
+codeberg = ""
 rss = "index.xml" # Add this to show RSS button in social.
 
 [params.social.config]

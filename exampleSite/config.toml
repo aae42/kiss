@@ -46,6 +46,7 @@ page = "" # Twitter Page username. If not set, params.social.twitter will be use
 
 [params.social]
 twitter = "ribicemir"
+codeberg = "ribice"
 github = "ribice"
 email = "ribice@gmail.com"
 linkedin = "ribice"
@@ -55,7 +56,7 @@ codepen = ""
 rss = "index.xml" # Add this to show RSS button in social.
 
 [params.social.config]
-platforms = ["github","facebook","twitter","instagram","email","codepen","linkedin"]
+platforms = ["codeberg", "github","facebook","twitter","instagram","email","codepen","linkedin"]
 
 [params.matomoAnalytics]
 siteID = 1
