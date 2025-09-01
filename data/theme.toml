@@ -1,5 +1,6 @@
 [social.base]
 bluesky = 'https://bsky.app/profile/'
+codeberg = 'https://codeberg.org/'
 codepen = 'https://codepen.io/'
 email =  'mailto:'
 facebook = 'https://facebook.com/'
