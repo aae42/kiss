@@ -1,37 +1,51 @@
 # Kiss
 
-![](https://www.ribice.ba/img/2/hugo-kiss.png)
+A stupidly simple blog theme for Hugo, maintained as a fork of [ribice/kiss](https://github.com/ribice/kiss), which is itself a fork of [Hemingway](https://github.com/tanksuzuki/hemingway).
 
-Kiss is a stupidly simple blog theme for Hugo. It's a fork of [Hemingway theme](https://github.com/tanksuzuki/hemingway) - [read why](https://www.dev.ribic.ba/hugo-kiss/).
+This fork is updated for current Hugo and is meant to be installed as a Hugo Module. It requires Hugo 0.158 or later and Go.
 
 ![](https://github.com/ribice/kiss/blob/master/images/screenshot.png)
 
 ## Getting Started
 
-Clone this repository to your hugo theme directory.
+From your site's root directory:
 
 ```bash
-mkdir themes
-cd themes
-git clone https://github.com/ribice/kiss.git
+hugo mod init github.com/you/your-site   # skip if you already have a go.mod
+hugo mod get github.com/aae42/kiss
+```
+
+Then add this to your `hugo.toml`:
+
+```toml
+[module]
+  [[module.imports]]
+    path = "github.com/aae42/kiss"
+```
+
+Run `hugo server` and open http://localhost:1313.
+
+To update the theme later:
+
+```bash
+hugo mod get -u github.com/aae42/kiss
 ```
 
 ## Site Configuration
 
-Take a look in the [exampleSite](https://github.com/ribice/kiss/tree/master/exampleSite) folder.
+Take a look in the [exampleSite](https://github.com/aae42/kiss/tree/master/exampleSite) folder.
 
 This directory contains an example config file and the content for the demo.
 It serves as an example setup for your documentation.
 
-Copy the `config.toml` in the root directory of your website. Overwrite the existing config file if necessary.
+Copy the settings you want into your site's config file.
 
-__[config.toml](https://github.com/ribice/kiss/blob/master/exampleSite/config.toml)__:
+__[config.toml](https://github.com/aae42/kiss/blob/master/exampleSite/config.toml)__:
 
 ```toml
 baseurl = "https://example.com"
 languageCode = "en"
 title = "Hugo Kiss theme"
-theme = "kiss"
 copyright = "&copy; <a href=\"https://github.com/ribice\">Emir Ribic</a> 2017"
 disqusShortname = "shortname"
 googleAnalytics = ""
@@ -196,14 +210,6 @@ adsenseTop: true # If adsense property is set (params.info.adsense) include an a
 adsenseBottom: true # If adsense property is set (params.info.adsense) include an ad below content
 hidden: true # If true, page will not be shown in the list view
 ```
-
-## Build
-
-```
-hugo server
-```
-
-You can go to localhost:1313 and this theme should be visible.
 
 ## License
 
