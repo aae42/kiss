@@ -1,5 +1,6 @@
 {{- $rss := site.Params.rss -}}
-{{- $full := and (reflect.IsMap $rss) $rss.includeContent -}}
+{{- $full := true -}}
+{{- if and (reflect.IsMap $rss) (isset $rss "includecontent") }}{{ $full = $rss.includeContent }}{{ end -}}
 {{- $authorEmail := "" -}}{{- $authorName := "" -}}
 {{- if reflect.IsMap $rss -}}{{- $authorEmail = $rss.authorEmail | default "" -}}{{- $authorName = $rss.authorName | default "" -}}{{- end -}}
 {{- $limit := site.Config.Services.RSS.Limit -}}
