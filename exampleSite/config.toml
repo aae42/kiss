@@ -1,5 +1,5 @@
 baseurl = "https://example.com"
-languageCode = "en"
+locale = "en"
 title = "Hugo Kiss theme"
 theme = "kiss"
 copyright = "&copy; <a href=\"https://github.com/ribice\">Emir Ribic</a> 2017"
