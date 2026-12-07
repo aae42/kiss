@@ -53,7 +53,7 @@ pagination.pagerSize = 5 # Number of posts per page
 enableRobotsTXT = true
 
 [params.rss] # Adding this tag enables RSS feed
-includeContent = true # Includes whole content in rss
+includeContent = true # Full post content in the RSS feed (false or unset: summary only)
 authorName = "Emir Ribic" # Author full name
 authorEmail = "ribice@gmail.com" # Author email
 
