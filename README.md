@@ -70,6 +70,11 @@ related = true # Includes related articles at the bottom of the article
 codeCopy = true # Add copy button above code blocks
 taxonomiesCount = true # Add taxonomies count
 
+
+[markup]
+  [markup.highlight]
+    noClasses = false  # use classes + shipped chroma.css for syntax colors
+
 [params.features]
 disqusOnDemand = true  # Load Disqus comments on click
 mathjax = false
@@ -179,6 +184,10 @@ It is recommended to put your own favicons
 in `/static` directory. They're easily created via [Favicon Generator](https://realfavicongenerator.net/).
 
 Customize `browserconfig.xml` and `site.webmanifest` to set `theme-color` and `background-color` for example.
+
+## Dark Mode
+
+The theme follows the OS color scheme, via `static/css/dark.css`. The shipped `static/css/chroma.css` handles syntax highlighting per mode, so it also needs Hugo's `markup.highlight.noClasses = false`.
 
 ## Related Articles
 

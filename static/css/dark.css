@@ -1,0 +1,116 @@
+/* Dark mode overrides, enabled automatically by the user's OS color scheme.
+   Loaded after style.css, so these rules win without !important. */
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background-color: #212326;
+  }
+
+  body {
+    background-color: #212326;
+    color: #d3d6db;
+  }
+
+  pre,
+  pre code {
+    background-color: #222324;
+    color: #d3d6db;
+  }
+
+  a {
+    color: #5aa3d0;
+  }
+
+  a:hover,
+  strong,
+  table th,
+  .title,
+  .subtitle strong,
+  .title a {
+    color: #eceff2;
+  }
+
+  .subtitle {
+    color: #aeb1b5;
+  }
+
+  hr {
+    border-top-color: #42464c;
+  }
+
+  .content blockquote {
+    background-color: #222324;
+    border-left-color: #42464c;
+  }
+
+  .section {
+    background-color: #212326;
+  }
+
+  .nav {
+    background-color: #212326;
+  }
+
+  .nav.has-shadow {
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+  }
+
+  .nav-item,
+  .nav-item .level-item {
+    color: #aeb1b5;
+  }
+
+  .nav-item a:hover .level-item,
+  .nav-item .level-item:hover {
+    color: #eceff2;
+  }
+
+  .footer {
+    background-color: #222324;
+  }
+
+  .box,
+  .button,
+  .card {
+    background-color: #222324;
+    color: #d3d6db;
+  }
+
+  .card {
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(0, 0, 0, 0.4);
+  }
+
+  .button.is-link {
+    color: #d3d6db;
+  }
+
+  .button.is-link:focus,
+  .button.is-link:hover {
+    background-color: #42464c;
+    color: #eceff2;
+  }
+
+  .panel-heading,
+  .tabs.is-boxed a:hover,
+  a.panel-block:hover {
+    background-color: #222324;
+  }
+
+  .copy-code-button {
+    color: #d3d6db;
+    background-color: #222324;
+    border-color: #d3d6db;
+  }
+
+  .copy-code-button:hover {
+    background-color: #42464c;
+  }
+
+  .copy-code-button:focus {
+    background-color: #4a4c50;
+  }
+
+  .copy-code-button:active {
+    background-color: #54565a;
+  }
+}

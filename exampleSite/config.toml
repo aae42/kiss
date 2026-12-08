@@ -30,6 +30,11 @@ codeCopy = true # Add copy button above code blocks
 taxonomiesCount = true # Add taxonomies count
 dateFormat = "01/02" # Change dateFormat DO NOT CHANGE THE NUMBER
 
+
+[markup]
+  [markup.highlight]
+    noClasses = false  # use classes + shipped chroma.css for syntax colors
+
 [params.features]
 disqusOnDemand = true  # Load Disqus comments on click
 mathjax = false
