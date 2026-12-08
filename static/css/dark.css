@@ -21,6 +21,26 @@
     color: #5aa3d0;
   }
 
+  .content a:not(.button):visited,
+  .related a:not(.button):visited {
+    color: #9d8fd0;
+  }
+
+  .footer a,
+  .footer a:visited {
+    color: #aeb1b5;
+  }
+
+  .footer a:hover,
+  .footer a:visited:hover {
+    color: #eceff2;
+  }
+
+  .footer a:not(.icon),
+  .footer a:visited:not(.icon) {
+    border-bottom-color: #42464c;
+  }
+
   a:hover,
   strong,
   table th,
